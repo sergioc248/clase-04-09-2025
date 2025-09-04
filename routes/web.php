@@ -40,6 +40,28 @@ Route::get('/', function () {
         echo "Esta es una funcion callback, saludos! <br>";
     });
 
+    echo "************* LISTAS Y MAPAS ************* <br><br>";
+
+    $lista = ["Fabian", "Suarez", 30, true];
+
+    echo $lista[1];
+
+    $lisProdut = [
+        "Camiseta" => [
+            "name" => "Camisa",
+            "price" => 20.5,
+            "stock" => 100,
+            "isActive" => true
+        ],
+        "Camiseta" => [
+            "name" => "Camisa",
+            "price" => 20.5,
+            "stock" => 100,
+            "isActive" => true
+        ]
+    ];
+    
+    echo $lisProdut["Camiseta"]["stock"];
     return view('welcome');
 });
 
