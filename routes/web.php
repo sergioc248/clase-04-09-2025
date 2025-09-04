@@ -46,7 +46,7 @@ Route::get('/', function () {
 
     echo $lista[1];
 
-    $lisProdut = [
+    $listProduct = [
         "Camiseta" => [
             "name" => "Camisa",
             "price" => 20.5,
@@ -61,7 +61,18 @@ Route::get('/', function () {
         ]
     ];
     
-    echo $lisProdut["Camiseta"]["stock"];
+    echo $listProduct["Camiseta"]["stock"];
+
+    echo "************* BUCLES ************* <br><br>";
+
+    for ($i = 0; $i < count($lista); $i++) {
+        echo $lista[$i] . "<br>";
+    }
+    
+    foreach ($listProduct as $product) {
+        echo $product["name"] . " - " . $product["price"] . "<br>";
+        
+    }
     return view('welcome');
 });
 
