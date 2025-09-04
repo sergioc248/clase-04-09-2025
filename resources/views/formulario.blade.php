@@ -46,7 +46,7 @@
             </div>
         @endif
 
-        <form action="{}" method="POST">
+        <form action="{{route('contacto.store')}}" method="GET">
             @csrf
 
             <div class="mb-3">
